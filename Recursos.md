@@ -4,3 +4,8 @@ Datos gubernamentales
 [Rnped digital](https://rnped.segob.gob.mx/)  
 [Consulta de mujeres y niñas desaparecidas](http://www.cns.gob.mx/extraviadosWeb/portals/extraviados.portal)  
 
+
+Otros
+
+[Dataviz lo quesigue](https://loquesigue.carto.com/tables/los_desaparecidos_en_m_c3_a9xico_los_desaparec/public)
+
